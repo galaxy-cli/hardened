@@ -1,4 +1,4 @@
-# harden
+# hardened
 
 A living library of practical guides for hardening tools, systems, and workflows—without turning everyday life into a fragile science project.
 
@@ -11,7 +11,7 @@ Most security advice falls into one of two traps:
 1. **Do nothing at all:** Leave defaults wide open, skip basic segmentation or backups, and hope nothing goes wrong.
 2. **Over-engineer everything:** Stack dozens of obscure tweaks, brittle rules, and extreme workarounds until simple tasks break, updates become chores, and you end up undoing half of it anyway.
 
-`harden` sits in the middle. It collects straightforward, realistic ways to harden whatever you are working with—browsers, home networks, password workflows, storage devices, and more—with an eye toward **real-world trade-offs**, **maintainability**, and **not breaking what you actually use**.
+`hardened` sits in the middle. It collects straightforward, realistic ways to harden whatever you are working with—browsers, home networks, password workflows, storage devices, and more—with an eye toward **real-world trade-offs**, **maintainability**, and **not breaking what you actually use**.
 
 ---
 
